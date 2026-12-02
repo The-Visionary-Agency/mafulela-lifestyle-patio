@@ -138,11 +138,7 @@
             color: #000000;
         }
 
-        /* Monochrome date picker icon for dark form */
-        input[type="date"]::-webkit-calendar-picker-indicator {
-            filter: invert(1);
-            cursor: pointer;
-        }
+      
     </style>
 </head>
 <body class="font-sans antialiased selection:bg-white selection:text-black">
@@ -771,13 +767,13 @@
     <!-- =====================================================================
        LOCATION FOOTER (Pure Black #000000 Background)
          ===================================================================== -->
-    <footer id="reserve" class="bg-black text-white pt-24 pb-12 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 pb-20 border-b border-white/15">
+    <footer id="contact" class="bg-black text-white pt-24 pb-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
 
-                <!-- Right Column: Brand Medallion, Address, Phone & Social -->
-                <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+        <div class="pb-20 border-b border-white/15">
+
+            <!-- Brand Medallion, Address, Phone & Social -->
+            <div class="flex flex-col space-y-6">
                     <div>
                         <!-- White Oval Logo Medallion -->
                         <div class="flex items-center gap-4 mb-6">
@@ -887,14 +883,7 @@
         // Set dynamic copyright year
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
-        // Set default date to today
-        const dateInput = document.getElementById('booking-date');
-        if (dateInput) {
-            const today = new Date().toISOString().split('T')[0];
-            dateInput.setAttribute('min', today);
-            dateInput.value = today;
-        }
-
+        
         // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -910,13 +899,6 @@
             });
         });
 
-        // Pre-select experience when clicking section links
-        function selectOccasion(occasionValue) {
-            const occasionSelect = document.getElementById('booking-occasion');
-            if (occasionSelect) {
-                occasionSelect.value = occasionValue;
-            }
-        }
 
         // Lightbox Controls
         const lightboxModal = document.getElementById('lightbox-modal');
@@ -940,32 +922,6 @@
             if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) {
                 closeLightbox();
             }
-        });
-
-        // WhatsApp Table/VIP Reservation Form Handler
-        const bookingForm = document.getElementById('whatsapp-booking-form');
-        bookingForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-
-            const name = document.getElementById('guest-name').value.trim();
-            const date = document.getElementById('booking-date').value;
-            const guests = document.getElementById('guest-count').value;
-            const occasion = document.getElementById('booking-occasion').value;
-
-            const message = [
-                `Hello Mafulela Lifestyle Patio!`,
-                `I would like to make a reservation:`,
-                ``,
-                `*Name:* ${name}`,
-                `*Date:* ${date}`,
-                `*Party Size:* ${guests}`,
-                `*Experience:* ${occasion}`,
-                ``,
-                `Thank you!`
-            ].join('\n');
-
-            const whatsappUrl = `https://wa.me/27693916240?text=${encodeURIComponent(message)}`;
-            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
         });
     </script>
 </body>
