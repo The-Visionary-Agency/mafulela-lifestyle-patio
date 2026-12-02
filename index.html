@@ -137,8 +137,6 @@
             background-color: #FFFFFF;
             color: #000000;
         }
-
-      
     </style>
 </head>
 <body class="font-sans antialiased selection:bg-white selection:text-black">
@@ -178,13 +176,13 @@
                     <a href="#lineup" class="hover:text-white transition-colors py-2">Weekly Lineup</a>
                     <a href="#culinary" class="hover:text-white transition-colors py-2">Platters &amp; Wines</a>
                     <a href="#gallery" class="hover:text-white transition-colors py-2">Gallery</a>
-                    <a href="#reserve" class="hover:text-white transition-colors py-2">Find Us</a>
+                    <a href="#contact" class="hover:text-white transition-colors py-2">Find Us</a>
                 </div>
 
                 <!-- CTA & Mobile Toggle -->
                 <div class="flex items-center gap-3">
-                    <a href="#reserve" class="hidden sm:inline-flex items-center justify-center h-10 px-5 rounded bg-white text-black border border-white text-xs font-bold uppercase tracking-[0.16em] hover:bg-black hover:text-white transition-all">
-                        Book a Table
+                    <a href="#contact" class="hidden sm:inline-flex items-center justify-center h-10 px-5 rounded bg-white text-black border border-white text-xs font-bold uppercase tracking-[0.16em] hover:bg-black hover:text-white transition-all">
+                        Visit Us
                     </a>
                     <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden h-10 w-10 inline-flex items-center justify-center rounded border border-white/30 text-white hover:bg-white hover:text-black transition-colors">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -202,12 +200,7 @@
             <a href="#lineup" class="mobile-link block text-xs uppercase tracking-[0.2em] text-neutral-300 hover:text-white py-2">Weekly Lineup</a>
             <a href="#culinary" class="mobile-link block text-xs uppercase tracking-[0.2em] text-neutral-300 hover:text-white py-2">Platters &amp; Wines</a>
             <a href="#gallery" class="mobile-link block text-xs uppercase tracking-[0.2em] text-neutral-300 hover:text-white py-2">Photo Gallery</a>
-            <a href="#reserve" class="mobile-link block text-xs uppercase tracking-[0.2em] text-neutral-300 hover:text-white py-2">Location &amp; Contact</a>
-            <div class="pt-3 border-t border-white/15">
-                <a href="#reserve" class="mobile-link btn-primary-mono w-full">
-                    Reserve Your Table
-                </a>
-            </div>
+            <a href="#contact" class="mobile-link block text-xs uppercase tracking-[0.2em] text-neutral-300 hover:text-white py-2">Location &amp; Contact</a>
         </div>
     </nav>
 
@@ -248,7 +241,21 @@
                         Where the energy feels alive. Living the moment, feeling every vibe. Pure energy. Pure life. Pure vibe. An atmosphere that brings you alive.
                     </p>
 
-                    
+                    <!-- Refined Uniform Monochrome Buttons -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4 pt-2 max-w-md sm:max-w-none mx-auto lg:mx-0">
+                        <a 
+                            href="#patio-vip" 
+                            class="btn-primary-mono"
+                        >
+                            Explore the Patio
+                        </a>
+                        <a 
+                            href="#contact" 
+                            class="btn-secondary-mono"
+                        >
+                            Location &amp; Contact
+                        </a>
+                    </div>
                 </div>
 
                 <!-- Right Hero Feature Image Column -->
@@ -349,9 +356,6 @@
                             <span class="text-xs font-semibold uppercase tracking-[0.16em] text-neutral-500">
                                 Casual &bull; Social &bull; Open Air
                             </span>
-                            <a href="#reserve" onclick="selectOccasion('Patio Table')" class="btn-light-invert">
-                                Reserve Patio
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -382,9 +386,6 @@
                             <span class="text-xs font-semibold uppercase tracking-[0.16em] text-neutral-500">
                                 Exclusive &bull; Bottle Service
                             </span>
-                            <a href="#reserve" onclick="selectOccasion('VIP Lounge')" class="btn-light-invert">
-                                Book VIP Booth
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -412,7 +413,7 @@
                 </p>
             </div>
 
-            <!-- 3 Balanced Monochrome Event Cards (Using Clean Venue/DJ/Culinary Photos Only — Zero Screenshots) -->
+            <!-- 3 Balanced Monochrome Event Cards -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
                 
                 <!-- Card 1: MOGODU MONDAY -->
@@ -443,9 +444,6 @@
                             <span class="text-[11px] uppercase tracking-[0.16em] text-neutral-400">
                                 #TasteOfHome
                             </span>
-                            <a href="#reserve" onclick="selectOccasion('Mogodu Monday')" class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]">
-                                Book Monday
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -481,9 +479,6 @@
                             <span class="text-[11px] uppercase tracking-[0.16em] text-neutral-400">
                                 17H00 &ndash; 20H00
                             </span>
-                            <a href="#reserve" onclick="selectOccasion('Ladies Night')" class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]">
-                                Book Thursday
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -526,9 +521,6 @@
                             <span class="text-[11px] uppercase tracking-[0.16em] text-neutral-400">
                                 Live Decks &amp; VIP
                             </span>
-                            <a href="#reserve" onclick="selectOccasion('VIP Lounge')" class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]">
-                                Book VIP Table
-                            </a>
                         </div>
                     </div>
                 </div>
@@ -749,77 +741,88 @@
     </section>
 
     <!-- =====================================================================
-       LOCATION FOOTER (Pure Black #000000 Background)
+         LOCATION & CONTACT FOOTER (Pure Black #000000 Background)
          ===================================================================== -->
     <footer id="contact" class="bg-black text-white pt-24 pb-12 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-7xl mx-auto">
-
-        <div class="pb-20 border-b border-white/15">
-
-            <!-- Brand Medallion, Address, Phone & Social -->
-            <div class="flex flex-col space-y-6">
-                    <div>
-                        <!-- White Oval Logo Medallion -->
-                        <div class="flex items-center gap-4 mb-6">
-                            <div class="w-14 h-20 rounded-full bg-white border border-white p-1.5 flex items-center justify-center overflow-hidden shrink-0">
-                                <img 
-                                    src="photo_3_2026-12-02_15-48-10.jpg" 
-                                    alt="Mafulela Lifestyle Patio Logo" 
-                                    class="w-full h-full object-contain grayscale contrast-125"
-                                    onerror="this.onerror=null; this.src='https://placehold.co/120x150/FFFFFF/000000?text=MLP';"
-                                >
-                            </div>
-                            <div>
-                                <span class="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-white block leading-none">
-                                    MAFULELA
-                                </span>
-                                <span class="text-xs tracking-[0.26em] text-neutral-400 uppercase font-medium block mt-1.5">
-                                    Lifestyle Patio
-                                </span>
-                            </div>
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="pb-20 border-b border-white/15 space-y-10">
+                
+                <!-- Brand Medallion & Tagline -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-14 h-20 rounded-full bg-white border border-white p-1.5 flex items-center justify-center overflow-hidden shrink-0">
+                            <img 
+                                src="photo_3_2026-12-02_15-48-10.jpg" 
+                                alt="Mafulela Lifestyle Patio Logo" 
+                                class="w-full h-full object-contain grayscale contrast-125"
+                                onerror="this.onerror=null; this.src='https://placehold.co/120x150/FFFFFF/000000?text=MLP';"
+                            >
                         </div>
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-white block leading-none">
+                                MAFULELA
+                            </span>
+                            <span class="text-xs tracking-[0.26em] text-neutral-400 uppercase font-medium block mt-1.5">
+                                Lifestyle Patio
+                            </span>
+                        </div>
+                    </div>
 
-                        <p class="font-serif italic text-lg sm:text-xl text-white mb-6">
-                            &ldquo;Quality Has a Name and Home&rdquo;
-                        </p>
+                    <p class="font-serif italic text-lg sm:text-xl text-white">
+                        &ldquo;Quality Has a Name and Home&rdquo;
+                    </p>
+                </div>
 
-                        <!-- Location & Contact Cards -->
-                        <div class="space-y-4">
-                            <div class="p-5 rounded-xl bg-[#0A0A0A] border border-white/20">
-                                <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 mb-1.5">Address</p>
-                                <p class="text-sm text-white leading-relaxed mb-4">
-                                    Corner of Shabangu and Sivunjathe Street,<br>
-                                    Sakhile, Standerton, South Africa, 2431
-                                </p>
-                                <a 
-                                    href="https://www.google.com/maps/search/?api=1&query=Corner+of+Shabangu+and+Sivunjathe+street+Sakhile+Standerton+2431+South+Africa" 
-                                    target="_blank" 
-                                    rel="noopener noreferrer"
-                                    class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]"
-                                >
-                                    Get Directions
-                                </a>
-                            </div>
+                <!-- 3-Column Location & Contact Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-6 rounded-xl bg-[#0A0A0A] border border-white/20 flex flex-col justify-between">
+                        <div>
+                            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 mb-2">Address</p>
+                            <p class="text-sm text-white leading-relaxed mb-5">
+                                Corner of Shabangu and Sivunjathe Street,<br>
+                                Sakhile, Standerton, South Africa, 2431
+                            </p>
+                        </div>
+                        <div>
+                            <a 
+                                href="https://www.google.com/maps/search/?api=1&query=Corner+of+Shabangu+and+Sivunjathe+street+Sakhile+Standerton+2431+South+Africa" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]"
+                            >
+                                Get Directions
+                            </a>
+                        </div>
+                    </div>
 
-                            <div class="p-5 rounded-xl bg-[#0A0A0A] border border-white/20">
-                                <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 mb-1.5">Phone &amp; WhatsApp</p>
-                                <a href="tel:+27693916240" class="text-lg font-semibold text-white hover:text-neutral-300 transition-colors block">
-                                    +27 69 391 6240
-                                </a>
-                            </div>
+                    <div class="p-6 rounded-xl bg-[#0A0A0A] border border-white/20 flex flex-col justify-between">
+                        <div>
+                            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 mb-2">Phone &amp; WhatsApp</p>
+                            <p class="text-sm text-neutral-400 mb-3">Direct venue enquiries:</p>
+                        </div>
+                        <div>
+                            <a href="tel:+27693916240" class="text-xl font-semibold text-white hover:text-neutral-300 transition-colors block">
+                                +27 69 391 6240
+                            </a>
+                        </div>
+                    </div>
 
-                            <div class="p-5 rounded-xl bg-[#0A0A0A] border border-white/20">
-                                <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 mb-2">Social</p>
-                                <a 
-                                    href="https://www.facebook.com/profile.php?id=61583959859554" 
-                                    target="_blank" 
-                                    rel="noopener noreferrer"
-                                    class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]"
-                                >
-                                    <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
-                                    Facebook Page
-                                </a>
-                            </div>
+                    <div class="p-6 rounded-xl bg-[#0A0A0A] border border-white/20 flex flex-col justify-between">
+                        <div>
+                            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-neutral-400 mb-2">Social</p>
+                            <p class="text-sm text-neutral-400 mb-5">Follow updates, events &amp; highlights:</p>
+                        </div>
+                        <div>
+                            <a 
+                                href="https://www.facebook.com/profile.php?id=61583959859554" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="btn-secondary-mono !min-h-[40px] !px-4 !py-2 !text-[11px]"
+                            >
+                                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                                Facebook Page
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -861,13 +864,12 @@
     </div>
 
     <!-- =====================================================================
-         JAVASCRIPT (Mobile Navigation, Lightbox, WhatsApp Booking)
+         JAVASCRIPT (Mobile Navigation & Lightbox)
          ===================================================================== -->
     <script>
         // Set dynamic copyright year
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
-        
         // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -882,7 +884,6 @@
                 mobileMenu.classList.add('hidden');
             });
         });
-
 
         // Lightbox Controls
         const lightboxModal = document.getElementById('lightbox-modal');
